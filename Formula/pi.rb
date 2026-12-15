@@ -6,23 +6,23 @@ class Pi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.57/pi-v0.12.57-aarch64-apple-darwin.tar.gz"
-      sha256 "6819bb5bfb6552051b2596a456e8093e39c3a2b38acd77ae9361e83ec3a4f16c"
+      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.58/pi-v0.12.58-aarch64-apple-darwin.tar.gz"
+      sha256 "9f6ffcf3cf89b30a43fb3cdec65522346e1ea6ef09c926dbf111b20586ff172c"
     end
     on_intel do
-      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.57/pi-v0.12.57-x86_64-apple-darwin.tar.gz"
-      sha256 "14b76e7765b1c3c8f4e301d37254e2fe755ce0b2401b859bd3ed6485626cf819"
+      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.58/pi-v0.12.58-x86_64-apple-darwin.tar.gz"
+      sha256 "ed930d469ae922d16965ef2eba8711302640e6e7a1724b0614001a21292574db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.57/pi-v0.12.57-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b352ad8520437abf83aec4fac58a94d7585803a2c329677d87fa1bde08f1bacf"
+      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.58/pi-v0.12.58-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b989765cfec8f106de1a49537fa34e1756b76a1bcb3c8ae7de34d453fc5c4c91"
     end
     on_intel do
-      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.57/pi-v0.12.57-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2426da5a6ccf48000aaaef0b6e6ed5312773480b2694711ef5d4ed7c94588654"
+      url "https://github.com/yannelli/pi-rust/releases/download/v0.12.58/pi-v0.12.58-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4f5c5d876be2e84dbbf581f6e71e5521953d8a7a2c882c4e8d037fcaebedb998"
     end
   end
 
